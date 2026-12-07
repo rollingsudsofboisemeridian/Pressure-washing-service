@@ -1,0 +1,1690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rolling Suds of Boise-Meridian | Power Washing &amp; Exterior Cleaning in Boise, ID</title>
+  <meta name="description" content="Rolling Suds of Boise-Meridian provides professional Power Washing, Roof Cleaning, and Deck Cleaning in Boise, ID. Call (208)-904-9348 or email roy.shuldberg@RollingSuds.com." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-white: #ffffff;
+      --bg-ice: #f4f8fd;
+      --bg-sky-tint: #e0f2fe;
+      --bg-navy: #071326;
+      --bg-navy-card: #0d1f3c;
+      --border-light: #dbe7f4;
+      --border-navy: rgba(255, 255, 255, 0.14);
+      --text-navy: #0b192c;
+      --text-slate: #475569;
+      --text-white: #ffffff;
+      --text-ice-muted: #94b2d1;
+      --brand-blue: #0066cc;
+      --brand-blue-dark: #004c99;
+      --brand-cyan: #0ea5e9;
+      --brand-cyan-bright: #38bdf8;
+      --max-w: 1240px;
+      --header-h: 88px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scrollbar-width: thin;
+      scrollbar-color: var(--brand-blue) var(--bg-ice);
+    }
+
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: var(--bg-ice);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: var(--brand-blue);
+      border-radius: 6px;
+    }
+
+    html, body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+      font-family: 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-white);
+      color: var(--text-navy);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* --- HEADER --- */
+    .rs-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: var(--header-h);
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-light);
+      box-shadow: 0 4px 20px rgba(7, 19, 38, 0.05);
+      z-index: 1000;
+    }
+
+    .rs-header-inner {
+      max-width: var(--max-w);
+      width: 100%;
+      height: 100%;
+      margin: 0 auto;
+      padding: 0 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .rs-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-navy);
+      flex-shrink: 0;
+    }
+
+    .rs-brand-logo {
+      height: 54px;
+      width: auto;
+      max-width: 145px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .rs-brand-text {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--text-navy);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    .rs-brand-text span {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--brand-blue);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .rs-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .rs-nav a {
+      color: var(--text-slate);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+
+    .rs-nav a:hover,
+    .rs-nav a.active {
+      color: var(--brand-blue);
+    }
+
+    .rs-header-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--brand-blue);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 11px 18px;
+      border-radius: 8px;
+      white-space: nowrap;
+      box-shadow: 0 6px 16px rgba(0, 102, 204, 0.22);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .rs-header-phone:hover {
+      background: var(--brand-blue-dark);
+      transform: translateY(-1px);
+    }
+
+    /* --- ANIMATED PRESSURE WASHER WAND & WATER SPRAY --- */
+    .washer-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(135deg, var(--brand-blue) 0%, var(--brand-cyan) 100%);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.94rem;
+      padding: 14px 26px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      overflow: visible;
+      box-shadow: 0 10px 24px rgba(0, 102, 204, 0.26);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .washer-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(14, 165, 233, 0.35);
+    }
+
+    .washer-icon-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+    }
+
+    .washer-wand-svg {
+      width: 24px;
+      height: 24px;
+      fill: none;
+      stroke: #ffffff;
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: transform 0.25s ease;
+    }
+
+    .washer-btn:hover .washer-wand-svg,
+    .washer-interactive:hover .washer-wand-svg {
+      animation: wandRecoil 0.35s ease-in-out infinite alternate;
+    }
+
+    @keyframes wandRecoil {
+      0% { transform: rotate(0deg) translateX(0); }
+      100% { transform: rotate(-10deg) translateX(-2px); }
+    }
+
+    .water-jet-container {
+      position: absolute;
+      right: -34px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 44px;
+      height: 36px;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .washer-btn:hover .water-jet-container,
+    .washer-interactive:hover .water-jet-container {
+      opacity: 1;
+    }
+
+    .water-stream {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      height: 2.5px;
+      width: 0;
+      background: linear-gradient(90deg, #ffffff, #7dd3fc, transparent);
+      border-radius: 4px;
+      transform-origin: left center;
+    }
+
+    .washer-btn:hover .water-stream.s1,
+    .washer-interactive:hover .water-stream.s1 {
+      transform: translateY(-50%) rotate(-18deg);
+      animation: jetBlast 0.55s ease-out infinite;
+    }
+    .washer-btn:hover .water-stream.s2,
+    .washer-interactive:hover .water-stream.s2 {
+      transform: translateY(-50%) rotate(0deg);
+      animation: jetBlast 0.45s ease-out 0.1s infinite;
+    }
+    .washer-btn:hover .water-stream.s3,
+    .washer-interactive:hover .water-stream.s3 {
+      transform: translateY(-50%) rotate(18deg);
+      animation: jetBlast 0.55s ease-out 0.2s infinite;
+    }
+
+    .water-drop {
+      position: absolute;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #38bdf8;
+      box-shadow: 0 0 6px #7dd3fc;
+      opacity: 0;
+    }
+
+    .washer-btn:hover .water-drop.d1,
+    .washer-interactive:hover .water-drop.d1 {
+      top: 4px;
+      left: 10px;
+      animation: dropArc1 0.6s ease-out infinite;
+    }
+    .washer-btn:hover .water-drop.d2,
+    .washer-interactive:hover .water-drop.d2 {
+      top: 16px;
+      left: 14px;
+      animation: dropArc2 0.55s ease-out 0.15s infinite;
+    }
+    .washer-btn:hover .water-drop.d3,
+    .washer-interactive:hover .water-drop.d3 {
+      top: 26px;
+      left: 10px;
+      animation: dropArc3 0.65s ease-out 0.25s infinite;
+    }
+
+    @keyframes jetBlast {
+      0% { width: 0; opacity: 1; }
+      70% { width: 34px; opacity: 0.9; }
+      100% { width: 42px; opacity: 0; }
+    }
+
+    @keyframes dropArc1 {
+      0% { transform: translate(0, 0) scale(1); opacity: 1; }
+      100% { transform: translate(28px, -14px) scale(0.4); opacity: 0; }
+    }
+
+    @keyframes dropArc2 {
+      0% { transform: translate(0, 0) scale(1.1); opacity: 1; }
+      100% { transform: translate(34px, 2px) scale(0.4); opacity: 0; }
+    }
+
+    @keyframes dropArc3 {
+      0% { transform: translate(0, 0) scale(1); opacity: 1; }
+      100% { transform: translate(26px, 16px) scale(0.4); opacity: 0; }
+    }
+
+    .washer-floating-badge {
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 12px 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 12px 28px rgba(7, 19, 38, 0.14);
+      cursor: pointer;
+      z-index: 5;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .washer-floating-badge:hover {
+      transform: translateY(-2px);
+      border-color: var(--brand-cyan);
+    }
+
+    .washer-badge-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--brand-blue);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .washer-badge-text strong {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: var(--text-navy);
+      line-height: 1.2;
+    }
+
+    .washer-badge-text span {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--brand-blue);
+    }
+
+    /* --- SHARED BUTTONS --- */
+    .btn-outline-blue {
+      display: inline-block;
+      background: #ffffff;
+      color: var(--text-navy);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.94rem;
+      padding: 14px 24px;
+      border: 1.5px solid var(--border-light);
+      border-radius: 8px;
+      transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-outline-blue:hover {
+      border-color: var(--brand-blue);
+      color: var(--brand-blue);
+      background: var(--bg-ice);
+    }
+
+    /* --- HERO SECTION --- */
+    .rs-hero {
+      position: relative;
+      width: 100%;
+      padding-top: calc(var(--header-h) + 52px);
+      padding-bottom: 84px;
+      background: linear-gradient(180deg, var(--bg-ice) 0%, #ffffff 100%);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .rs-container {
+      max-width: var(--max-w);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    .rs-hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .rs-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand-blue);
+      background: var(--bg-sky-tint);
+      padding: 6px 13px;
+      border-radius: 6px;
+      margin-bottom: 16px;
+    }
+
+    .rs-hero-title {
+      font-size: clamp(2.1rem, 3.6vw, 3.15rem);
+      font-weight: 800;
+      line-height: 1.13;
+      letter-spacing: -0.025em;
+      color: var(--text-navy);
+      margin-bottom: 18px;
+    }
+
+    .rs-hero-title span {
+      color: var(--brand-blue);
+    }
+
+    .rs-hero-desc {
+      font-size: 1.03rem;
+      color: var(--text-slate);
+      line-height: 1.72;
+      margin-bottom: 28px;
+    }
+
+    .rs-hero-desc strong {
+      color: var(--text-navy);
+    }
+
+    .rs-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .rs-hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border-light);
+      font-size: 0.87rem;
+      color: var(--text-slate);
+    }
+
+    .rs-hero-meta strong {
+      color: var(--text-navy);
+    }
+
+    .rs-hero-media {
+      position: relative;
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 20px 44px rgba(7, 19, 38, 0.08);
+    }
+
+    .rs-hero-img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+    }
+
+    /* --- ABOUT US SECTION (BACKGROUND WASHER SPRAYING LEFT -> RIGHT) --- */
+    .rs-about {
+      position: relative;
+      width: 100%;
+      padding: 96px 0;
+      background: linear-gradient(135deg, #f8fbff 0%, #eef6ff 60%, #e4f1fe 100%);
+      border-bottom: 1px solid var(--border-light);
+      overflow: hidden;
+    }
+
+    /* Background Washer Layer Across Section */
+    .rs-about-bg-washer {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    .rs-bg-washer-machine {
+      position: relative;
+      left: -18px;
+      width: 340px;
+      opacity: 0.24;
+      flex-shrink: 0;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      pointer-events: none;
+    }
+
+    .rs-about:hover .rs-bg-washer-machine {
+      opacity: 0.55;
+      transform: translateX(4px);
+    }
+
+    .rs-bg-washer-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .rs-bg-lance {
+      transform-origin: 154px 87px;
+      transition: transform 0.25s ease;
+    }
+
+    .rs-about:hover .rs-bg-lance {
+      animation: bgLancePulse 0.3s ease-in-out infinite alternate;
+    }
+
+    @keyframes bgLancePulse {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(-4deg) translateX(-2px); }
+    }
+
+    /* Left-to-Right Background Water Spray Across Section */
+    .rs-bg-water-flow {
+      position: absolute;
+      left: 295px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: calc(100% - 295px);
+      height: 360px;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      z-index: 1;
+    }
+
+    .rs-about:hover .rs-bg-water-flow {
+      opacity: 1;
+    }
+
+    .rs-bg-jet {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      height: 4px;
+      width: 0;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.95), rgba(56, 189, 248, 0.85), rgba(2, 132, 199, 0.45), transparent);
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.5);
+      transform-origin: left center;
+    }
+
+    .rs-about:hover .rs-bg-jet.j1 {
+      transform: translateY(-70px) rotate(-10deg);
+      animation: bgSprayRight 0.7s linear infinite;
+    }
+    .rs-about:hover .rs-bg-jet.j2 {
+      transform: translateY(-35px) rotate(-5deg);
+      animation: bgSprayRight 0.62s linear 0.08s infinite;
+    }
+    .rs-about:hover .rs-bg-jet.j3 {
+      transform: translateY(0px) rotate(0deg);
+      animation: bgSprayRight 0.56s linear 0.04s infinite;
+    }
+    .rs-about:hover .rs-bg-jet.j4 {
+      transform: translateY(35px) rotate(5deg);
+      animation: bgSprayRight 0.64s linear 0.12s infinite;
+    }
+    .rs-about:hover .rs-bg-jet.j5 {
+      transform: translateY(70px) rotate(10deg);
+      animation: bgSprayRight 0.72s linear 0.16s infinite;
+    }
+
+    @keyframes bgSprayRight {
+      0% {
+        width: 0;
+        opacity: 0.9;
+      }
+      75% {
+        width: 100%;
+        opacity: 0.75;
+      }
+      100% {
+        width: 100%;
+        opacity: 0;
+      }
+    }
+
+    .rs-bg-droplet {
+      position: absolute;
+      left: 16px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #ffffff, #38bdf8 65%, #0284c7);
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.65);
+      opacity: 0;
+    }
+
+    .rs-about:hover .rs-bg-droplet.d1 { top: 85px; animation: bgDropFly1 0.68s ease-out infinite; }
+    .rs-about:hover .rs-bg-droplet.d2 { top: 125px; animation: bgDropFly2 0.62s ease-out 0.08s infinite; }
+    .rs-about:hover .rs-bg-droplet.d3 { top: 165px; animation: bgDropFly3 0.58s ease-out 0.14s infinite; }
+    .rs-about:hover .rs-bg-droplet.d4 { top: 195px; animation: bgDropFly2 0.65s ease-out 0.1s infinite; }
+    .rs-about:hover .rs-bg-droplet.d5 { top: 235px; animation: bgDropFly4 0.7s ease-out 0.18s infinite; }
+    .rs-about:hover .rs-bg-droplet.d6 { top: 270px; animation: bgDropFly3 0.74s ease-out 0.22s infinite; }
+
+    @keyframes bgDropFly1 {
+      0% { transform: translateX(0) translateY(0) scale(1); opacity: 0.95; }
+      100% { transform: translateX(680px) translateY(-42px) scale(0.45); opacity: 0; }
+    }
+    @keyframes bgDropFly2 {
+      0% { transform: translateX(0) translateY(0) scale(1.1); opacity: 0.95; }
+      100% { transform: translateX(740px) translateY(-14px) scale(0.5); opacity: 0; }
+    }
+    @keyframes bgDropFly3 {
+      0% { transform: translateX(0) translateY(0) scale(1); opacity: 0.95; }
+      100% { transform: translateX(780px) translateY(18px) scale(0.45); opacity: 0; }
+    }
+    @keyframes bgDropFly4 {
+      0% { transform: translateX(0) translateY(0) scale(1.1); opacity: 0.95; }
+      100% { transform: translateX(700px) translateY(45px) scale(0.4); opacity: 0; }
+    }
+
+    /* Foreground Content Above Background Washer */
+    .rs-about .rs-container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .rs-about-grid {
+      display: grid;
+      grid-template-columns: 0.96fr 1.04fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .rs-about-media {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(6px);
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 16px 36px rgba(7, 19, 38, 0.06);
+    }
+
+    .rs-about-img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+    }
+
+    .rs-about-caption {
+      padding: 14px 6px 4px 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-navy);
+    }
+
+    .rs-dot-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rs-dot-label::before {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--brand-cyan);
+    }
+
+    .rs-section-title {
+      font-size: clamp(1.8rem, 3.1vw, 2.55rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--text-navy);
+      margin-bottom: 16px;
+    }
+
+    .rs-about-lead {
+      font-size: 1.02rem;
+      color: var(--text-slate);
+      line-height: 1.72;
+      margin-bottom: 14px;
+    }
+
+    .rs-about-lead strong {
+      color: var(--text-navy);
+    }
+
+    .rs-about-body {
+      font-size: 0.96rem;
+      color: var(--text-slate);
+      line-height: 1.72;
+      margin-bottom: 22px;
+    }
+
+    .rs-checklist {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .rs-checklist li {
+      position: relative;
+      padding-left: 22px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--text-navy);
+    }
+
+    .rs-checklist li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--brand-blue);
+    }
+
+    /* --- SERVICES SECTION --- */
+    .rs-services {
+      width: 100%;
+      padding: 88px 0;
+      background-color: var(--bg-ice);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .rs-section-head {
+      max-width: 720px;
+      margin-bottom: 44px;
+    }
+
+    .rs-section-sub {
+      font-size: 1rem;
+      color: var(--text-slate);
+      line-height: 1.68;
+    }
+
+    .rs-services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .rs-service-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 10px 28px rgba(7, 19, 38, 0.04);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .rs-service-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--brand-cyan);
+      box-shadow: 0 18px 36px rgba(0, 102, 204, 0.1);
+    }
+
+    .rs-service-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--bg-sky-tint);
+      color: var(--brand-blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+      margin-bottom: 18px;
+    }
+
+    .rs-service-name {
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--text-navy);
+      margin-bottom: 10px;
+    }
+
+    .rs-service-text {
+      font-size: 0.94rem;
+      color: var(--text-slate);
+      line-height: 1.68;
+    }
+
+    .rs-services-cta {
+      margin-top: 34px;
+    }
+
+    /* --- WHY CHOOSE US SECTION --- */
+    .rs-why {
+      width: 100%;
+      padding: 88px 0;
+      background-color: var(--bg-white);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .rs-why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .rs-why-card {
+      background: var(--bg-ice);
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 28px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .rs-why-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--brand-blue);
+    }
+
+    .rs-why-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brand-blue);
+      margin-bottom: 10px;
+    }
+
+    .rs-why-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--text-navy);
+      margin-bottom: 8px;
+    }
+
+    .rs-why-desc {
+      font-size: 0.94rem;
+      color: var(--text-slate);
+      line-height: 1.66;
+    }
+
+    /* --- CONTACT US SECTION --- */
+    .rs-contact {
+      width: 100%;
+      padding: 88px 0;
+      background-color: var(--bg-ice);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .rs-contact-box {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      padding: 36px;
+      box-shadow: 0 14px 34px rgba(7, 19, 38, 0.04);
+    }
+
+    .rs-contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      list-style: none;
+      margin-bottom: 28px;
+    }
+
+    .rs-contact-grid li {
+      background: var(--bg-ice);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .rs-contact-grid li strong {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--brand-blue);
+      margin-bottom: 6px;
+    }
+
+    .rs-contact-grid a,
+    .rs-contact-grid span {
+      font-size: 0.97rem;
+      font-weight: 700;
+      color: var(--text-navy);
+      text-decoration: none;
+      line-height: 1.5;
+      display: block;
+      word-break: break-word;
+    }
+
+    .rs-contact-grid a:hover {
+      color: var(--brand-blue);
+    }
+
+    /* --- CLIENT REVIEWS SECTION --- */
+    .rs-reviews {
+      width: 100%;
+      padding: 88px 0;
+      background-color: var(--bg-white);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .rs-reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .rs-review-card {
+      background: var(--bg-ice);
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .rs-stars {
+      color: var(--brand-blue);
+      font-size: 0.96rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .rs-quote {
+      font-size: 0.95rem;
+      color: var(--text-slate);
+      line-height: 1.7;
+    }
+
+    .rs-reviewer {
+      padding-top: 14px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .rs-reviewer-name {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--text-navy);
+    }
+
+    .rs-reviewer-meta {
+      font-size: 0.82rem;
+      color: var(--text-slate);
+    }
+
+    /* --- FOOTER --- */
+    .rs-footer {
+      width: 100%;
+      background-color: var(--bg-navy);
+      color: var(--text-white);
+      padding-top: 72px;
+    }
+
+    .rs-footer-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.8fr 1.05fr 1.15fr;
+      gap: 32px;
+      padding-bottom: 52px;
+      border-bottom: 1px solid var(--border-navy);
+      align-items: start;
+    }
+
+    .rs-footer-logo-wrap {
+      display: inline-block;
+      background: #ffffff;
+      padding: 8px 12px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+
+    .rs-footer-logo {
+      height: 52px;
+      width: auto;
+      max-width: 165px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .rs-footer-brand {
+      font-size: 1.04rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .rs-footer-about {
+      font-size: 0.91rem;
+      color: var(--text-ice-muted);
+      line-height: 1.7;
+    }
+
+    .rs-footer-heading {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #ffffff;
+      margin-bottom: 16px;
+    }
+
+    .rs-footer-menu {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .rs-footer-menu a {
+      color: var(--text-ice-muted);
+      text-decoration: none;
+      font-size: 0.92rem;
+      transition: color 0.2s ease;
+    }
+
+    .rs-footer-menu a:hover {
+      color: var(--brand-cyan-bright);
+    }
+
+    .rs-footer-contact {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.91rem;
+      color: var(--text-ice-muted);
+    }
+
+    .rs-footer-contact strong {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #ffffff;
+      margin-bottom: 2px;
+    }
+
+    .rs-footer-contact a {
+      color: var(--text-ice-muted);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .rs-footer-contact a:hover {
+      color: var(--brand-cyan-bright);
+    }
+
+    .rs-footer-map {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border-navy);
+      background: var(--bg-navy-card);
+    }
+
+    .rs-footer-map iframe {
+      width: 100%;
+      height: 225px;
+      display: block;
+      border: 0;
+    }
+
+    .rs-footer-bottom {
+      padding: 22px 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--text-ice-muted);
+    }
+
+    .rs-footer-credit a {
+      color: var(--brand-cyan-bright);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .rs-footer-credit a:hover {
+      text-decoration: underline;
+    }
+
+    /* Windows 1366px Laptop Optimization */
+    @media (max-width: 1380px) {
+      .rs-container,
+      .rs-header-inner {
+        max-width: 1180px;
+      }
+    }
+
+    @media (max-width: 1080px) {
+      .rs-footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 960px) {
+      .rs-header-phone { display: none; }
+      .rs-hero-grid,
+      .rs-about-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      .rs-services-grid,
+      .rs-why-grid,
+      .rs-contact-grid,
+      .rs-reviews-grid {
+        grid-template-columns: 1fr;
+      }
+      .rs-hero-img,
+      .rs-about-img {
+        height: 320px;
+      }
+      .rs-bg-washer-machine {
+        width: 240px;
+        opacity: 0.18;
+      }
+      .rs-bg-water-flow {
+        left: 205px;
+        width: calc(100% - 205px);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .rs-nav { gap: 14px; }
+      .rs-nav a { font-size: 0.78rem; }
+      .rs-brand-text { display: none; }
+      .rs-hero {
+        padding-top: calc(var(--header-h) + 36px);
+        padding-bottom: 64px;
+      }
+      .rs-about,
+      .rs-services,
+      .rs-why,
+      .rs-contact,
+      .rs-reviews {
+        padding: 64px 0;
+      }
+      .rs-container,
+      .rs-header-inner {
+        padding: 0 16px;
+      }
+      .rs-footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .rs-hero-img,
+      .rs-about-img {
+        height: 240px;
+      }
+      .rs-bg-washer-machine {
+        display: none;
+      }
+      .rs-bg-water-flow {
+        left: 0;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="rs-header">
+    <div class="rs-header-inner">
+      <a href="index.html" class="rs-brand">
+        <img
+          src="https://rollingsudspowerwashing.wordpress.com/wp-content/uploads/2025/10/logo.webp?w=348&amp;h=172"
+          alt="Rolling Suds of Boise-Meridian Logo"
+          class="rs-brand-logo"
+        />
+        <div class="rs-brand-text">
+          Rolling Suds
+          <span>of Boise-Meridian</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="rs-nav">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="tel:2089049348" class="rs-header-phone">(208)-904-9348</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="rs-hero">
+    <div class="rs-container">
+      <div class="rs-hero-grid">
+
+        <div>
+          <span class="rs-eyebrow">Rolling Suds of Boise-Meridian &bull; Boise, ID</span>
+          <h1 class="rs-hero-title">Professional <span>Power Washing</span> &amp; Exterior Cleaning in Boise &amp; Meridian.</h1>
+          <p class="rs-hero-desc">
+            <strong>Rolling Suds of Boise-Meridian</strong> restores curb appeal for homes and businesses across Boise, ID with safe, high-efficiency power washing, roof cleaning, and deck cleaning.
+          </p>
+
+          <div class="rs-hero-actions">
+            <!-- Animated Pressure Washer Button -->
+            <a href="tel:2089049348" class="washer-btn" title="Hover to spray! Call (208)-904-9348">
+              <span class="washer-icon-wrap">
+                <svg class="washer-wand-svg" viewBox="0 0 24 24">
+                  <path d="M3 17l5-5" />
+                  <path d="M6 14l4 4" />
+                  <path d="M9 13l9-9" />
+                  <path d="M18 4l2 2" />
+                </svg>
+                <span class="water-jet-container" aria-hidden="true">
+                  <span class="water-stream s1"></span>
+                  <span class="water-stream s2"></span>
+                  <span class="water-stream s3"></span>
+                  <span class="water-drop d1"></span>
+                  <span class="water-drop d2"></span>
+                  <span class="water-drop d3"></span>
+                </span>
+              </span>
+              <span>Call (208)-904-9348</span>
+            </a>
+
+            <a href="services.html" class="btn-outline-blue">Explore Services</a>
+          </div>
+
+          <div class="rs-hero-meta">
+            <span><strong>Address:</strong> 6400 W Contractor St #103, Boise, ID 83709</span>
+            <span><strong>Email:</strong> roy.shuldberg@RollingSuds.com</span>
+          </div>
+        </div>
+
+        <div class="rs-hero-media">
+          <img
+            src="https://www.bobvila.com/wp-content/uploads/2024/07/GettyImages-175411606-how-to-clean-concrete-floors-and-driveways.jpg?strip=all&amp;quality=85"
+            alt="Rolling Suds of Boise-Meridian Power Washing Concrete and Driveways"
+            class="rs-hero-img"
+          />
+
+          <!-- Interactive Washer Wand Badge (Sprays Water on Hover) -->
+          <div class="washer-floating-badge washer-interactive" title="Hover over the washer wand!">
+            <div class="washer-badge-circle">
+              <span class="washer-icon-wrap">
+                <svg class="washer-wand-svg" viewBox="0 0 24 24">
+                  <path d="M3 17l5-5" />
+                  <path d="M6 14l4 4" />
+                  <path d="M9 13l9-9" />
+                  <path d="M18 4l2 2" />
+                </svg>
+                <span class="water-jet-container" aria-hidden="true">
+                  <span class="water-stream s1"></span>
+                  <span class="water-stream s2"></span>
+                  <span class="water-stream s3"></span>
+                  <span class="water-drop d1"></span>
+                  <span class="water-drop d2"></span>
+                  <span class="water-drop d3"></span>
+                </span>
+              </span>
+            </div>
+            <div class="washer-badge-text">
+              <strong>Hover Washer Wand</strong>
+              <span>Deep Exterior Wash &bull; Boise-Meridian</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION WITH BACKGROUND WASHER SPRAYING LEFT -> RIGHT -->
+  <section id="about" class="rs-about">
+
+    <!-- Background Pressure Washer & Left-to-Right Spray -->
+    <div class="rs-about-bg-washer" aria-hidden="true">
+      <div class="rs-bg-washer-machine">
+        <svg class="rs-bg-washer-svg" viewBox="0 0 260 220">
+          <!-- Washer Frame -->
+          <rect x="44" y="96" width="96" height="62" rx="10" fill="#0066cc" />
+          <rect x="52" y="104" width="80" height="22" rx="5" fill="#0ea5e9" />
+          <circle cx="118" cy="115" r="4" fill="#ffffff" />
+          <line x1="62" y1="115" x2="98" y2="115" stroke="#ffffff" stroke-width="3" stroke-linecap="round" />
+
+          <!-- Handle -->
+          <path d="M56 96 V54 C56 46 62 42 70 42 H112 C118 42 122 46 122 52" fill="none" stroke="#0b192c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+
+          <!-- Hose -->
+          <path d="M138 124 C156 124 152 154 134 158" fill="none" stroke="#0b192c" stroke-width="6" stroke-linecap="round" />
+
+          <!-- Wheels -->
+          <circle cx="68" cy="168" r="22" fill="#0b192c" />
+          <circle cx="68" cy="168" r="11" fill="#e0f2fe" />
+          <circle cx="68" cy="168" r="4.5" fill="#0066cc" />
+
+          <circle cx="122" cy="168" r="22" fill="#0b192c" />
+          <circle cx="122" cy="168" r="11" fill="#e0f2fe" />
+          <circle cx="122" cy="168" r="4.5" fill="#0066cc" />
+
+          <!-- Spray Gun & Lance Pointing Left -> Right -->
+          <g class="rs-bg-lance">
+            <path d="M148 92 L142 114 L152 116 L158 96 Z" fill="#0b192c" />
+            <rect x="142" y="80" width="24" height="15" rx="4" fill="#0284c7" />
+            <line x1="166" y1="87" x2="226" y2="87" stroke="#0b192c" stroke-width="6" stroke-linecap="round" />
+            <rect x="224" y="82" width="14" height="10" rx="2.5" fill="#0ea5e9" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Water Spray Moving Left -> Right Across Background -->
+      <div class="rs-bg-water-flow">
+        <span class="rs-bg-jet j1"></span>
+        <span class="rs-bg-jet j2"></span>
+        <span class="rs-bg-jet j3"></span>
+        <span class="rs-bg-jet j4"></span>
+        <span class="rs-bg-jet j5"></span>
+
+        <span class="rs-bg-droplet d1"></span>
+        <span class="rs-bg-droplet d2"></span>
+        <span class="rs-bg-droplet d3"></span>
+        <span class="rs-bg-droplet d4"></span>
+        <span class="rs-bg-droplet d5"></span>
+        <span class="rs-bg-droplet d6"></span>
+      </div>
+    </div>
+
+    <div class="rs-container">
+      <div class="rs-about-grid">
+
+        <div class="rs-about-media">
+          <img
+            src="https://i.pinimg.com/originals/9d/cf/b0/9dcfb04efb900fe85970d34b5c1ce5c2.png"
+            alt="About Rolling Suds of Boise-Meridian Exterior Washing Team"
+            class="rs-about-img"
+          />
+          <div class="rs-about-caption">
+            <span class="rs-dot-label">Rolling Suds of Boise-Meridian</span>
+            <span>Boise, ID 83709</span>
+          </div>
+        </div>
+
+        <div>
+          <span class="rs-eyebrow">About Us</span>
+          <h2 class="rs-section-title">Trusted Exterior Cleaning Specialists in Boise &amp; Meridian.</h2>
+          <p class="rs-about-lead">
+            <strong>Rolling Suds of Boise-Meridian</strong> delivers dependable, surface-safe exterior washing designed to remove stubborn dirt, grime, algae, and weather buildup without damaging your property.
+          </p>
+          <p class="rs-about-body">
+            Operating out of Boise, ID, our team matches the right pressure and cleaning technique to concrete driveways, roofs, and outdoor wood or composite decks—leaving every surface fresh, clean, and well-protected.
+          </p>
+
+          <ul class="rs-checklist">
+            <li>Surface-appropriate pressure and soft-wash methods for every material</li>
+            <li>Reliable scheduling and clear estimates from our Boise-Meridian team</li>
+            <li>Direct local support at (208)-904-9348 or roy.shuldberg@RollingSuds.com</li>
+          </ul>
+
+          <a href="about.html" class="btn-outline-blue">Learn More About Us &rarr;</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="rs-services">
+    <div class="rs-container">
+      <div class="rs-section-head">
+        <span class="rs-eyebrow">Our Services</span>
+        <h2 class="rs-section-title">Exterior Cleaning Services by Rolling Suds of Boise-Meridian.</h2>
+        <p class="rs-section-sub">
+          Focused, professional exterior care tailored for residential and commercial properties in Boise, ID.
+        </p>
+      </div>
+
+      <div class="rs-services-grid">
+
+        <article class="rs-service-card">
+          <div>
+            <div class="rs-service-icon">01</div>
+            <h3 class="rs-service-name">Power Washing</h3>
+            <p class="rs-service-text">
+              High-efficiency power washing for driveways, sidewalks, patios, siding, and concrete surfaces—lifting embedded grime, oil spots, and seasonal buildup cleanly.
+            </p>
+          </div>
+        </article>
+
+        <article class="rs-service-card">
+          <div>
+            <div class="rs-service-icon">02</div>
+            <h3 class="rs-service-name">Roof Cleaning</h3>
+            <p class="rs-service-text">
+              Gentle, effective roof cleaning that clears dark streaks, moss, and organic buildup while protecting shingles and extending your roof&rsquo;s lifespan.
+            </p>
+          </div>
+        </article>
+
+        <article class="rs-service-card">
+          <div>
+            <div class="rs-service-icon">03</div>
+            <h3 class="rs-service-name">Deck Cleaning</h3>
+            <p class="rs-service-text">
+              Thorough wood and composite deck cleaning that removes weathered graying, mildew, and slippery residue so your outdoor living space looks refreshed and ready.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="rs-services-cta">
+        <a href="services.html" class="washer-btn">
+          <span class="washer-icon-wrap">
+            <svg class="washer-wand-svg" viewBox="0 0 24 24">
+              <path d="M3 17l5-5" />
+              <path d="M6 14l4 4" />
+              <path d="M9 13l9-9" />
+              <path d="M18 4l2 2" />
+            </svg>
+            <span class="water-jet-container" aria-hidden="true">
+              <span class="water-stream s1"></span>
+              <span class="water-stream s2"></span>
+              <span class="water-stream s3"></span>
+            </span>
+          </span>
+          <span>View All Services</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US SECTION -->
+  <section id="why-choose-us" class="rs-why">
+    <div class="rs-container">
+      <div class="rs-section-head">
+        <span class="rs-eyebrow">Why Choose Us</span>
+        <h2 class="rs-section-title">Why Boise &amp; Meridian Property Owners Choose Rolling Suds.</h2>
+        <p class="rs-section-sub">
+          Professional equipment, proven surface-safe methods, and attentive local service on every visit.
+        </p>
+      </div>
+
+      <div class="rs-why-grid">
+
+        <article class="rs-why-card">
+          <span class="rs-why-tag">Surface-Safe Methods</span>
+          <h3 class="rs-why-title">Right Pressure for Every Material</h3>
+          <p class="rs-why-desc">
+            From durable concrete driveways to delicate roof shingles and decks, we calibrate our wash process to clean deeply without etching or damage.
+          </p>
+        </article>
+
+        <article class="rs-why-card">
+          <span class="rs-why-tag">Commercial-Grade Gear</span>
+          <h3 class="rs-why-title">Consistent, Streak-Free Results</h3>
+          <p class="rs-why-desc">
+            Our professional washing systems deliver uniform coverage and thorough rinsing so your exterior surfaces stay cleaner longer.
+          </p>
+        </article>
+
+        <article class="rs-why-card">
+          <span class="rs-why-tag">Local Boise-Meridian Team</span>
+          <h3 class="rs-why-title">Dependable Communication</h3>
+          <p class="rs-why-desc">
+            Connect directly with our Boise office at (208)-904-9348 or roy.shuldberg@RollingSuds.com for prompt quotes and on-time service.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT US SECTION -->
+  <section id="contact" class="rs-contact">
+    <div class="rs-container">
+      <div class="rs-section-head">
+        <span class="rs-eyebrow">Contact Us</span>
+        <h2 class="rs-section-title">Get in Touch with Rolling Suds of Boise-Meridian.</h2>
+        <p class="rs-section-sub">
+          Call, email, or visit our Boise location to schedule Power Washing, Roof Cleaning, or Deck Cleaning.
+        </p>
+      </div>
+
+      <div class="rs-contact-box">
+        <ul class="rs-contact-grid">
+          <li>
+            <strong>Phone</strong>
+            <a href="tel:2089049348">(208)-904-9348</a>
+          </li>
+          <li>
+            <strong>Email</strong>
+            <a href="mailto:roy.shuldberg@RollingSuds.com">roy.shuldberg@RollingSuds.com</a>
+          </li>
+          <li>
+            <strong>Address</strong>
+            <span>6400 W Contractor St #103,<br />Boise, ID 83709, United States</span>
+          </li>
+        </ul>
+
+        <a href="tel:2089049348" class="washer-btn">
+          <span class="washer-icon-wrap">
+            <svg class="washer-wand-svg" viewBox="0 0 24 24">
+              <path d="M3 17l5-5" />
+              <path d="M6 14l4 4" />
+              <path d="M9 13l9-9" />
+              <path d="M18 4l2 2" />
+            </svg>
+            <span class="water-jet-container" aria-hidden="true">
+              <span class="water-stream s1"></span>
+              <span class="water-stream s2"></span>
+              <span class="water-stream s3"></span>
+            </span>
+          </span>
+          <span>Call (208)-904-9348</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT REVIEWS SECTION -->
+  <section id="reviews" class="rs-reviews">
+    <div class="rs-container">
+      <div class="rs-section-head">
+        <span class="rs-eyebrow">Client Reviews</span>
+        <h2 class="rs-section-title">What Local Clients Say About Rolling Suds of Boise-Meridian.</h2>
+        <p class="rs-section-sub">
+          Feedback from homeowners across Boise and Meridian who trust our exterior cleaning team.
+        </p>
+      </div>
+
+      <div class="rs-reviews-grid">
+
+        <article class="rs-review-card">
+          <div>
+            <div class="rs-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="rs-quote">
+              &ldquo;Rolling Suds of Boise-Meridian made our driveway and walkways look brand new. Punctual, courteous, and very thorough from start to finish.&rdquo;
+            </p>
+          </div>
+          <div class="rs-reviewer">
+            <div class="rs-reviewer-name">Mark R.</div>
+            <div class="rs-reviewer-meta">Power Washing &bull; Boise, ID</div>
+          </div>
+        </article>
+
+        <article class="rs-review-card">
+          <div>
+            <div class="rs-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="rs-quote">
+              &ldquo;Our roof had dark streaks and moss buildup, and their roof cleaning service cleared it safely without any mess left behind. Highly recommend.&rdquo;
+            </p>
+          </div>
+          <div class="rs-reviewer">
+            <div class="rs-reviewer-name">Sarah L.</div>
+            <div class="rs-reviewer-meta">Roof Cleaning &bull; Meridian, ID</div>
+          </div>
+        </article>
+
+        <article class="rs-review-card">
+          <div>
+            <div class="rs-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="rs-quote">
+              &ldquo;They cleaned our backyard deck right before summer and brought back the natural look of the boards. Great communication and fair pricing.&rdquo;
+            </p>
+          </div>
+          <div class="rs-reviewer">
+            <div class="rs-reviewer-name">Jason K.</div>
+            <div class="rs-reviewer-meta">Deck Cleaning &bull; Boise, ID</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="rs-footer">
+    <div class="rs-container">
+      <div class="rs-footer-grid">
+
+        <div>
+          <div class="rs-footer-logo-wrap">
+            <img
+              src="https://rollingsudspowerwashing.wordpress.com/wp-content/uploads/2025/10/logo.webp?w=348&amp;h=172"
+              alt="Rolling Suds of Boise-Meridian Logo"
+              class="rs-footer-logo"
+            />
+          </div>
+          <div class="rs-footer-brand">Rolling Suds of Boise-Meridian</div>
+          <p class="rs-footer-about">
+            Professional Power Washing, Roof Cleaning, and Deck Cleaning serving Boise, Meridian, and surrounding communities.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="rs-footer-heading">Menu</h3>
+          <ul class="rs-footer-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="rs-footer-heading">Contact Info</h3>
+          <ul class="rs-footer-contact">
+            <li>
+              <strong>Phone</strong>
+              <a href="tel:2089049348">(208)-904-9348</a>
+            </li>
+            <li>
+              <strong>Email</strong>
+              <a href="mailto:roy.shuldberg@RollingSuds.com">roy.shuldberg@RollingSuds.com</a>
+            </li>
+            <li>
+              <strong>Address</strong>
+              <span>6400 W Contractor St #103,<br />Boise, ID 83709, United States</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="rs-footer-heading">Location Map</h3>
+          <div class="rs-footer-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d46247.839189148894!2d-116.2063517!3d43.5755101!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x675858c35e9377b9%3A0x1179687ac3841441!2sRolling%20Suds%20of%20Boise-Meridian!5e0!3m2!1sen!2s!4v1796665695169!5m2!1sen!2s"
+              width="400"
+              height="300"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              title="Rolling Suds of Boise-Meridian Location Map"
+            ></iframe>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="rs-footer-bottom">
+        <span>&copy; 2026 Rolling Suds of Boise-Meridian. All rights reserved.</span>
+        <span class="rs-footer-credit">Website by <a href="https://therankinggeeks.ai/" target="_blank" rel="noopener noreferrer">The Ranking Geeks</a></span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
